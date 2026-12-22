@@ -5,3 +5,6 @@ dist/
 build/
 coverage/
 *.log
+
+# Serena tool files (local only)
+.serena/
